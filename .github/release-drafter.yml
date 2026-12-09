@@ -10,10 +10,6 @@ template: |
 
   $CHANGES
 
-  ## New Contributors
-
-  $NEW_CONTRIBUTORS
-
 sort-by: 'title'
 sort-direction: 'ascending'
 
@@ -60,14 +56,10 @@ categories:
   - title: 'Removed'
     semver-increment: major
     when:
-      labels:
-        - 'removed'
-  - title: 'Machine translations'
-    semver-increment: patch
-    collapse-after: 20
-    when:
-      labels:
-        - 'machine'
+      - conventional:
+          type: 'feat'
+      - labels:
+          - 'removed'
   - title: 'Dependencies'
     semver-increment: patch
     collapse-after: 10
