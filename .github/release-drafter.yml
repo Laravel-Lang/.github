@@ -17,9 +17,12 @@ template: |
 sort-by: 'title'
 sort-direction: 'ascending'
 
-include-commits: true
-
 categories:
+  - type: 'version-resolver'
+    semver-increment: major
+    when:
+      conventional:
+        breaking: true
   - title: 'Security'
     semver-increment: patch
     when:
@@ -35,19 +38,23 @@ categories:
   - title: 'Added'
     semver-increment: minor
     when:
-      labels:
-        - 'added'
-        - 'feature'
-        - 'enhancement'
+      - conventional:
+          type: 'feat'
+      - labels:
+          - 'added'
+          - 'feature'
+          - 'enhancement'
   - title: 'Changed'
-    semver-increment: minor
+    semver-increment: patch
   - title: 'Fixed'
     semver-increment: patch
     when:
-      labels:
-        - 'fix'
-        - 'bug'
-        - 'bugfix'
+      - conventional:
+          type: 'fix'
+      - labels:
+          - 'fix'
+          - 'bug'
+          - 'bugfix'
   - title: 'Removed'
     semver-increment: major
     when:
