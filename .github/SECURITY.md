@@ -1,14 +1,11 @@
 # Security Policy
 
-**PLEASE DON'T DISCLOSE SECURITY-RELATED ISSUES PUBLICLY, [SEE BELOW](#reporting-a-vulnerability).**
-
 ## Supported Versions
 
-Please see [our support policy](https://laravel-lang.com/release-notes.html#support_policy) for information on supported
-versions for security releases.
+This policy applies to Laravel-Lang packages running on compatible Laravel versions that still receive security fixes from the Laravel team. For support dates, see the [Laravel-Lang support policy](https://laravel-lang.com/release-notes#support-policy).
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within Laravel, please send an email to Andrey Helldar at
-helldar@dragon-code.pro.
-All security vulnerabilities will be promptly addressed.
+Report vulnerabilities in Laravel-Lang packages privately by emailing [Andrey Helldar](mailto:helldar@dragon-code.pro) or [Fred Delrieu](mailto:caouecs@caouecs.net). Keep the details confidential while the maintainers investigate.
+
+For what to include in your report, see the [Laravel-Lang security policy](https://laravel-lang.com/security-policy#reporting-a-vulnerability).
