@@ -1,52 +1,65 @@
-# Contributor Covenant Code of Conduct
+# Laravel Lang Code of Conduct
 
-## Our Pledge
+## Our commitment
 
-In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free
-experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion,
-or sexual identity and orientation.
-
-## Our Standards
-
-Examples of behavior that contributes to creating a positive environment include:
-
-* Using welcoming and inclusive language
-* Being respectful of differing viewpoints and experiences
-* Gracefully accepting constructive criticism
-* Focusing on what is best for the community
-* Showing empathy towards other community members
-
-Examples of unacceptable behavior by participants include:
-
-* The use of sexualized language or imagery and unwelcome sexual attention or advances
-* Trolling, insulting/derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or electronic address, without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a professional setting
-
-## Our Responsibilities
-
-Project maintainers are responsible for clarifying the standards of acceptable behavior and are expected to take appropriate and fair corrective action in response to any instances
-of unacceptable behavior.
-
-Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this
-Code of Conduct, or to ban temporarily or permanently any contributor for other behaviors that they deem inappropriate, threatening, offensive, or harmful.
+We want everyone to be able to contribute to Laravel Lang without facing
+harassment or discrimination. We welcome people of all backgrounds and
+experience levels, regardless of age, disability, neurodiversity, race,
+ethnicity, nationality, language, religion, sex, gender identity or
+expression, sexual orientation, education, or socioeconomic status.
 
 ## Scope
 
-This Code of Conduct applies both within project spaces and in public spaces when an individual is representing the project or its community. Examples of representing a project or
-community include using an official project e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
-Representation of a project may be further defined and clarified by project maintainers.
+This code applies to all official Laravel Lang community spaces, including
+the [Mona repository](https://github.com/Laravel-Lang/mona), individual
+package repositories, and
+[GitHub Discussions](https://github.com/orgs/Laravel-Lang/discussions).
+It covers contributions, pull request reviews, comments, and discussions.
+It also applies when someone officially represents Laravel Lang, including
+through a project account or at an event.
 
-## Enforcement
+## Expected behavior
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project team. The project team will review and investigate all complaints, and
-will respond in a way that it deems appropriate to the circumstances. The project team is obligated to maintain confidentiality with regard to the reporter of an incident. Further
-details of specific enforcement policies may be posted separately.
+- Treat others with respect, including when you disagree.
+- Give constructive feedback about the contribution. Receive feedback in
+  the same spirit.
+- Make room for different levels of experience and language proficiency.
+- Take responsibility for your actions and help repair harm you cause.
 
-Project maintainers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's
-leadership.
+## Unacceptable behavior
+
+- Harassment in public or private, including continued unwanted contact
+  after someone asks you to stop.
+- Personal attacks, insults, discriminatory remarks, or stereotyping.
+- Unwanted sexual attention, advances, or sexualized remarks or imagery.
+- Sharing someone else's private information without their permission.
+- Threatening or encouraging violence or harm.
+- Impersonating others, evading moderation measures, or retaliating against
+  someone for reporting a concern or participating in a review.
+
+## Report a violation
+
+Email [Andrey Helldar](mailto:helldar@dragon-code.pro) or
+[Fred Delrieu](mailto:caouecs@caouecs.net) privately. If the report concerns
+one of them, contact the other directly.
+
+Describe what happened, where and when it happened, and who was involved,
+as far as you know. Include relevant links or screenshots if available.
+Keep incident details out of public issues, pull requests, and discussions.
+
+## How we handle reports
+
+Maintainers without a conflict of interest will review reports promptly
+and fairly. We will protect the reporter's identity and limit access to
+the report to those handling it.
+
+Maintainers may remove content that violates this code. Depending on the
+severity and impact of the behavior, they may issue a private warning,
+restrict participation for a set period, suspend access temporarily, or
+ban someone permanently. Serious violations can warrant immediate action.
 
 ## Attribution
 
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), version 2.1.
+This code adapts [Contributor Covenant 3.0](https://www.contributor-covenant.org/version/3/0/code_of_conduct/),
+maintained by the Organization for Ethical Source. This adaptation is
+licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
