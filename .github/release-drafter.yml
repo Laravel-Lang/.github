@@ -17,6 +17,8 @@ template: |
 sort-by: 'title'
 sort-direction: 'ascending'
 
+include-commits: true
+
 categories:
   - type: 'version-resolver'
     semver-increment: major
