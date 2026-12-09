@@ -1,8 +1,8 @@
-# Laravel Lang Code of Conduct
+# Laravel-Lang Code of Conduct
 
 ## Our commitment
 
-We want everyone to be able to contribute to Laravel Lang without facing
+We want everyone to be able to contribute to Laravel-Lang without facing
 harassment or discrimination. We welcome people of all backgrounds and
 experience levels, regardless of age, disability, neurodiversity, race,
 ethnicity, nationality, language, religion, sex, gender identity or
@@ -10,12 +10,12 @@ expression, sexual orientation, education, or socioeconomic status.
 
 ## Scope
 
-This code applies to all official Laravel Lang community spaces, including
+This code applies to all official Laravel-Lang community spaces, including
 the [Mona repository](https://github.com/Laravel-Lang/mona), individual
 package repositories, and
 [GitHub Discussions](https://github.com/orgs/Laravel-Lang/discussions).
 It covers contributions, pull request reviews, comments, and discussions.
-It also applies when someone officially represents Laravel Lang, including
+It also applies when someone officially represents Laravel-Lang, including
 through a project account or at an event.
 
 ## Expected behavior
