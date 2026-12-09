@@ -54,10 +54,8 @@ categories:
   - title: 'Removed'
     semver-increment: major
     when:
-      - conventional:
-          type: 'feat'
-      - labels:
-          - 'removed'
+      labels:
+        - 'removed'
   - title: 'Dependencies'
     semver-increment: patch
     collapse-after: 10
