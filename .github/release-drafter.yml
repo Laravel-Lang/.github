@@ -1,9 +1,11 @@
 name-template: '$RESOLVED_VERSION'
 tag-template: '$RESOLVED_VERSION'
-change-template: '- #$NUMBER $TITLE by $AUTHORS'
+change-template: '- $CHANGE_REFERENCE $CHANGE_TITLE by $CHANGE_AUTHORS'
 category-template: '### $TITLE'
 change-author-template: '$AUTHOR_MENTION'
 change-authors-separator: ', '
+
+include-commits: true
 
 template: |
   ## What's Changed
