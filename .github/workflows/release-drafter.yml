@@ -1,23 +1,30 @@
-name: Release
+name: Release Drafter
 
 on:
-    workflow_call:
+  workflow_call:
+    outputs:
+      tag_name:
+        description: "Tag name"
+        value: ${{ jobs.draft.outputs.tag_name }}
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   draft:
-    name: Draft
+    name: Release Draft
+    runs-on: ubuntu-latest
 
-    permissions:
-        contents: write
-        pull-requests: read
-
-    runs-on: ubuntu-slim
+    outputs:
+      tag_name: ${{ steps.drafter.outputs.tag_name }}
 
     steps:
-      - uses: release-drafter/release-drafter@a8c0645c9a394340fc4c35b945a4c5d227fd82da # 8.1.0
+      - id: drafter
+        uses: release-drafter/release-drafter@a8c0645c9a394340fc4c35b945a4c5d227fd82da # 8.1.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
